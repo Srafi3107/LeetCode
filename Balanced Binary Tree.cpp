@@ -26,6 +26,6 @@ public:
     }
 
     bool isBalanced(TreeNode* root) {
-        return height(root) != 0
+        return height(root) != -1;
     }
 };
