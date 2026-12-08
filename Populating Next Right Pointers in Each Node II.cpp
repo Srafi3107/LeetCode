@@ -35,6 +35,6 @@ public:
             prev->next = NULL;
         }
 
-        return
+        return root;
     }
 };
