@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     Node* connect(Node* root) {
@@ -36,6 +35,6 @@ public:
             prev->next = NULL;
         }
 
-        return root;
+        return
     }
 };
